@@ -22,7 +22,7 @@
 Понадобятся Python 3.10+, установленный Ollama и токен Telegram-бота от [@BotFather](https://t.me/BotFather).
 
 ```powershell
-git clone https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation.git
+git clone https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation.git
 cd Local-LLM-Telegram-Bot-xam-preparation
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -68,4 +68,4 @@ Copy-Item .env.example .env
 - Переоформлен README. Добавлены ссылка на оригинал, описание тренировки, демо и таблица команд.
 - Исправлена команда клонирования. Шаги запуска сверены с текущим кодом, включая список разрешённых пользователей и настройки Ollama.
 
-[Сравнить форк с оригиналом](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/compare/main...DatskiDa:Local-LLM-Telegram-Bot-xam-preparation:main)
+[Сравнить форк с оригиналом](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/compare/main...Little-hackathons:Local-LLM-Telegram-Bot-xam-preparation:main)
